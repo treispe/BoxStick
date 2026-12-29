@@ -1,6 +1,6 @@
 # BoxStick
 
-Drive the machines in Dirt Town with your RadioMaster radio. BoxStick reads the radio over USB, shows itself to the game as an Xbox controller, and gives every machine its own controls. Made by TREISPE.
+Drive the machines in Dirt Town with your RadioMaster radio. BoxStick reads the radio over USB, shows itself to the game as an Xbox controller, and gives every machine its own controls. It should also work in Farming Simulator and other games that take a controller, but that hasn't been tested yet. Made by TREISPE.
 
 ![The Live page](pictures/live.png)
 
@@ -36,6 +36,22 @@ In Dirt Town, open the settings, go to **Controls**, and set the radio itself to
 
 ![The guides](pictures/guides.png)
 
+## Other games
+
+BoxStick was made for Dirt Town, and that is the only game it has been tested in. To other games it looks like a normal Xbox controller, and it can also press keyboard keys, so it should work in most games that take a controller or joystick. For example:
+
+| Kind of game | Examples | Tested |
+|---|---|---|
+| Digging and building | Dirt Town | Yes |
+| Farming | Farming Simulator | Not yet |
+| Construction | Construction Simulator | Not yet |
+| Trucks and off-road | SnowRunner, Euro Truck Simulator 2 | Not yet |
+| Flying | Microsoft Flight Simulator | Not yet |
+
+In another game, add a machine of your own, choose what each joystick, switch and dial does, and set the same controls in the game. The ready-made controls, and finding out by itself which machine and attachment you have, are made for Dirt Town.
+
+If you try one, please open an issue and tell me how it goes.
+
 ## Good to know
 
 - The first time you're in a machine, press its key: F8 Rampant, F9 Loader, F10 Dozer, F11 Hauler, F12 Excavator. You can add machines of your own.
@@ -54,4 +70,4 @@ BoxStick is free. If it helps you, you can [support it on Ko-fi](https://ko-fi.c
 
 MIT, see [LICENSE](LICENSE). The typeface is Archivo, under the SIL Open Font License (`boxer/web/fonts/OFL.txt`).
 
-BoxStick isn't made or endorsed by RadioMaster, EdgeTX or the makers of Dirt Town. The names only say what it works with.
+BoxStick isn't made or endorsed by RadioMaster, EdgeTX or the makers of Dirt Town or any other game named here. The names only say what it works with.
