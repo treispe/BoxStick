@@ -62,6 +62,10 @@ If you try one, please open an issue and tell me how it goes.
 
 ![What the game can do](pictures/game.png)
 
+## Made with AI
+
+Most of the work on BoxStick, the code and the texts, was done with Claude, an AI made by Anthropic. The ideas, and the testing on a real radio, are by TREISPE. BoxStick comes as it is, without any warranty. If something is wrong, please open an issue.
+
 ## Support
 
 BoxStick is free. If it helps you, you can [support it on Ko-fi](https://ko-fi.com/treispe).
@@ -70,4 +74,4 @@ BoxStick is free. If it helps you, you can [support it on Ko-fi](https://ko-fi.c
 
 MIT, see [LICENSE](LICENSE). The typeface is Archivo, under the SIL Open Font License (`boxer/web/fonts/OFL.txt`).
 
-BoxStick isn't made or endorsed by RadioMaster, EdgeTX or the makers of Dirt Town or any other game named here. The names only say what it works with.
+BoxStick isn't made or endorsed by RadioMaster, EdgeTX, Anthropic or the makers of Dirt Town or any other game named here. The names only say what it works with.
