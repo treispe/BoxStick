@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+boxer_mapper_config.json*
+backups/
+check_log.json
+button_log.txt
+detect_log.txt
+add.json*
+*.pgm
